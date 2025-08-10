@@ -1,0 +1,56 @@
+# 环境变量和配置
+.env
+*.env
+config.py
+secrets.json
+*.key
+*.pem
+
+# 数据库文件
+*.db
+*.sqlite
+security_center.db
+
+# AI模型文件
+Llama-Phishsense-1B/
+Llama-3.2-1B-Pure/
+*.safetensors
+*.bin
+*.model
+
+# 日志文件
+logs/
+*.log
+
+# 用户上传文件
+uploads/
+datasets/
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
